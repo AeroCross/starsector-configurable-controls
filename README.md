@@ -6,4 +6,4 @@ Tested with **Starsector 0.98.5a-RC10**.
 
 Get the mod by downloading the Zip file in [`/dist/`](dist/).
 
-See [CONTRIBUTING.md] for more information.
+See [./CONTRIBUTING.md] for more information.
