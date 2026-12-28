@@ -1,0 +1,11 @@
+{
+  "id": "configurable_controls",
+  "name": "Configurable Controls",
+  "version": "0.1.0",
+  "description": "Rebind the seven campaign tabs through LunaLib's Mod Settings.",
+  "gameVersion": "0.98.5a-RC10",
+  "utility": true,
+  "jars": ["jars/ConfigurableControls.jar"],
+  "modPlugin": "configurablecontrols.ConfigurableControlsPlugin",
+  "dependencies": [{"id": "lunalib", "name": "LunaLib"}]
+}

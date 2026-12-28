@@ -1,0 +1,9 @@
+fieldID,fieldName,fieldType,defaultValue,secondaryValue,fieldDescription,minValue,maxValue,tab
+instructions,Instructions,Text,Click a key field and press the new key. Press Esc while editing a field to restore the game's binding. Save to apply your changes.,,,,,
+CHARACTER,Character,Keycode,0,,Character tab shortcut. Standard game key is C.,,,
+FLEET,Fleet,Keycode,0,,Fleet tab shortcut. Standard game key is F.,,,
+REFIT,Refit,Keycode,0,,Refit tab shortcut. Standard game key is R.,,,
+CARGO,Crew/Cargo,Keycode,0,,Crew/Cargo shortcut. Also used by the game to dismiss some cargo panels. Standard game key is I.,,,
+MAP,Map,Keycode,0,,Map tab shortcut. Standard game key is Tab.,,,
+INTEL,Intel,Keycode,0,,Intel tab shortcut. Standard game key is E.,,,
+OUTPOSTS,Command,Keycode,0,,Command tab shortcut. Standard game key is D.,,,
